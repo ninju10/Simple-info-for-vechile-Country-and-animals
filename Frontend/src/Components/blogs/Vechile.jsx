@@ -8,7 +8,7 @@ export default function Vehicles(){
     const [vechile_data, setVechile] = useState([])
 
     useEffect(() => {
-      fetch('http://54.211.188.243/api/vechiles/',{
+      fetch('54.211.188.243/api/vechiles/',{
         method:"GET"
       })
       .then((res)=> res.json())
