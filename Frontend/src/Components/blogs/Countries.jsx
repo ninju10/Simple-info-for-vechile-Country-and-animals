@@ -2,15 +2,14 @@
 
 
 import { useState,useEffect } from "react"
-
-
+import { API_BASE_URL } from "../../config"
 
 export default function Countries(){
 
     const [country_data, setCountry] = useState([])
 
     useEffect(() => {
-      fetch('54.211.188.243:8000/api/countries/',{
+      fetch(`${API_BASE_URL}/api/countries/`,{
         method:"GET"
       })
       .then((res)=> res.json())

@@ -4,9 +4,9 @@ services:
   backend:
     build:
       context: ./Backend
-    command: python manage.py runserver 54.211.188.243:8000
+    command: python manage.py runserver 0.0.0.0:6255
     ports:
-      - "8000:8000"
+      - "6255:6255"
     volumes:
       - ./Backend:/app
     environment:
@@ -16,9 +16,9 @@ services:
   frontend:
     build:
       context: ./Frontend
-    command: npm run dev -- --host 0.0.0.0
+    command: npm run dev -- --host 0.0.0.0 --port 7262
     ports:
-      - "5173:5173"
+      - "7262:7262"
     volumes:
       - ./Frontend:/app
       - /app/node_modules

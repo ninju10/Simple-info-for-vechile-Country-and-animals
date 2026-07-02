@@ -1,14 +1,13 @@
 
 import { useState,useEffect } from "react"
-
-
+import { API_BASE_URL } from "../../config"
 
 export default function Vehicles(){
 
     const [vechile_data, setVechile] = useState([])
 
     useEffect(() => {
-      fetch('54.211.188.243:8000/api/vechiles/',{
+      fetch(`${API_BASE_URL}/api/vechiles/`,{
         method:"GET"
       })
       .then((res)=> res.json())

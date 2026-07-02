@@ -1,13 +1,12 @@
 import { useState,useEffect } from "react"
-
-
+import { API_BASE_URL } from "../../config"
 
 export default function Animal(){
 
     const [animal_data, setAnimal] = useState([])
 
     useEffect(() => {
-      fetch('54.211.188.243:8000/api/animals/',{
+      fetch(`${API_BASE_URL}/api/animals/`,{
         method:"GET"
       })
       .then((res)=> res.json())
