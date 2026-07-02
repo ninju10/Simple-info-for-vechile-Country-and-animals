@@ -10,7 +10,7 @@ export default function Countries(){
     const [country_data, setCountry] = useState([])
 
     useEffect(() => {
-      fetch('http://127.0.0.1:8000/api/countries/',{
+      fetch('http://54.211.188.243/api/countries/',{
         method:"GET"
       })
       .then((res)=> res.json())
